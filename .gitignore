@@ -1,0 +1,7 @@
+# XAMPP / OS 関連
+Thumbs.db
+.DS_Store
+*.log
+
+# PHP 関連
+.phpunit.result.cache
